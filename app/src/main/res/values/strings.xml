@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">苹果检测</string>
+    <string name="app_full_name">苹果目标检测与性能评估系统</string>
+    <string name="tab_home">首页</string>
+    <string name="tab_models">模型管理</string>
+    <string name="tab_detect">单图检测</string>
+    <string name="tab_batch">批量评测</string>
+    <string name="tab_report">实验报告</string>
+</resources>

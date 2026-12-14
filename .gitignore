@@ -1,0 +1,42 @@
+# Gradle
+.gradle/
+build/
+!gradle/wrapper/gradle-wrapper.jar
+
+# IDE
+.idea/
+*.iml
+*.ipr
+*.iws
+.vscode/
+.classpath
+.project
+.settings/
+
+# Android Studio
+local.properties
+captures/
+externalNativeBuild/
+.cxx/
+
+# 签名与密钥（严禁提交）
+*.jks
+*.keystore
+keystore.properties
+
+# 构建产物
+app/build/
+*/build/
+*.apk
+*.aab
+!app/build/outputs/apk/release/app-release.apk
+
+# 日志与临时文件
+*.log
+.DS_Store
+Thumbs.db
+
+# 实验数据与模型权重（不入库）
+*.onnx
+*.pt
+*.tflite

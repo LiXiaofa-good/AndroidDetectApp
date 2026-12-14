@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+    <!-- 检测框 -->
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M30,34 L30,44 M30,34 L40,34 M30,74 L30,64 M30,74 L40,74
+                           M78,34 L68,34 M78,34 L78,44 M78,74 L68,74 M78,74 L78,64"
+        android:strokeColor="#FFFFFF"
+        android:strokeWidth="4"
+        android:fillAlpha="0"
+        android:strokeAlpha="1" />
+    <!-- 简化苹果轮廓 -->
+    <path
+        android:fillColor="#A5D6A7"
+        android:pathData="M54,42 C50,38 43,39 40,45 C37,51 40,62 46,67 C50,70 52,68 54,68
+                          C56,68 58,70 62,67 C68,62 71,51 68,45 C65,39 58,38 54,42 Z" />
+    <path
+        android:fillColor="#81C784"
+        android:pathData="M54,42 C54,38 56,34 60,32 C58,36 56,39 54,42 Z" />
+</vector>

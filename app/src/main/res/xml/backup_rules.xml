@@ -1,0 +1,4 @@
+<?xml version="1.0" encoding="utf-8"?>
+<full-backup-content>
+    <!-- 模型副本与实验数据库随自动备份保留；SAF 持久化权限无法跨设备恢复 -->
+</full-backup-content>
