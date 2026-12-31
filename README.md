@@ -78,4 +78,10 @@ APK 输出路径：`app/build/outputs/apk/release/app-release.apk`。
 
 ## 许可证
 
-Copyright (c) 2026 Faqiang Li
+## License
+
+AndroidDetectApp is released under the MIT License.
+See the [LICENSE](LICENSE) file for details.
+
+Third-party libraries and externally supplied model weights
+remain subject to their respective licenses.
