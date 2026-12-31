@@ -78,4 +78,4 @@ APK 输出路径：`app/build/outputs/apk/release/app-release.apk`。
 
 ## 许可证
 
-本项目仅供学习与研究使用。
+Copyright (c) 2026 Faqiang Li
